@@ -1,0 +1,24 @@
+[0m12:57:50.940987 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000169D100DDC0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000169D3F2D8E0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000169D19D6270>]}
+
+
+============================== 12:57:50.951610 | 69d64b2b-50de-4484-aa8a-59dfa8356f1b ==============================
+[0m12:57:50.951610 [info ] [MainThread]: Running with dbt=1.11.11
+[0m12:57:50.953609 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\lenovo\\.dbt', 'invocation_command': 'dbt init my_project', 'indirect_selection': 'eager', 'use_colors': 'True', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m12:57:51.016566 [debug] [MainThread]: Starter project path: D:\Snowflake\DBT\dbt_project\dbt-env\Lib\site-packages\dbt\include\starter_project
+[0m12:57:51.051173 [info ] [MainThread]: 
+Your new dbt project "my_project" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m12:57:51.054207 [info ] [MainThread]: Setting up your profile.
